@@ -1,0 +1,14 @@
+{
+  "year": 2026,
+  "fusion": "equal",
+  "observation_through": 2025,
+  "train_targets_through": 2024,
+  "validation_target": 2025,
+  "development_year": 2020,
+  "eligible_researchers": 105369,
+  "first_time_pairs": 5551044619,
+  "recurrence_pairs": 215777,
+  "width": 64,
+  "lr": 0.002,
+  "passes": 31
+}

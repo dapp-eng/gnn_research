@@ -1,0 +1,11 @@
+fold,test_target,task,n_candidates,n_positives
+fold_2021,2021,first_time,859318132,6083
+fold_2021,2021,recurrence,44021,3582
+fold_2022,2022,first_time,1314677091,6173
+fold_2022,2022,recurrence,65190,4115
+fold_2023,2023,first_time,1833822023,9743
+fold_2023,2023,recurrence,86180,5990
+fold_2024,2024,first_time,2648673756,12884
+fold_2024,2024,recurrence,117964,8129
+fold_2025,2025,first_time,3866692317,16266
+fold_2025,2025,recurrence,161394,9994

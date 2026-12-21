@@ -1,0 +1,12 @@
+metric,value
+Unique work IDs in the frozen raw archive,139268
+Rows before work-ID deduplication,139268
+Repeated work IDs removed,0
+Repeated nonempty DOI removed,0
+Researchers known by the first forecast origin,3003
+Distinct study-site researchers,105369
+Panel publications,136330
+Possibly incomplete author lists in archive,0
+Panel publications without DOI,32964
+Panel publications without title,132
+Panel publications with multiple panel members,80308

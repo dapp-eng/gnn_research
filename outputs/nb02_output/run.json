@@ -1,0 +1,93 @@
+{
+  "architecture": {
+    "method": "ATGCR",
+    "encoder": "dynamic heterogeneous graph attention",
+    "relations": [
+      "author_to_paper",
+      "topic_to_paper",
+      "keyword_to_paper",
+      "paper_to_author",
+      "coauthor_to_author"
+    ],
+    "snapshot_window": 4,
+    "message_dim": 32,
+    "neighbor_limits": [
+      4,
+      4,
+      3,
+      4,
+      6
+    ],
+    "graph_projection_seed": 42,
+    "panel_limit": 256,
+    "history": "four group-specific corrections for activity, timing and semantic evidence",
+    "residual": "bounded paper and coauthor updates by task",
+    "route_initial": 0.04,
+    "route_limit": 0.5,
+    "message_loss_weight": 0.08,
+    "negative_pooling": {
+      "first_time": "maximum",
+      "recurrence": "maximum"
+    },
+    "attention": "shared relation transforms and task-specific temporal weights",
+    "evidence_gate": "shared",
+    "fusion": "validation-selected equal or regularized adaptive",
+    "balance_weight": 0.25,
+    "auxiliary_weight": 0.2,
+    "fusion_selection": "2020 paired seed means, recurrence AP and geometric mean AP",
+    "initialization_seeds": [
+      42,
+      123,
+      2025
+    ],
+    "supervision_seed": 42
+  },
+  "fusion_selection": {
+    "rule": "equal",
+    "year": 2020,
+    "width": 64,
+    "lr": 0.002,
+    "seeds": [
+      42,
+      123,
+      2025
+    ],
+    "draw_seed": 42,
+    "balance": 0.0,
+    "auxiliary": 0.0
+  },
+  "method": "ATGCR",
+  "full_name": "Adaptive Temporal Graph-based Collaboration Ranking",
+  "input": "96fffdf4c09c1bd2",
+  "seeds": [
+    42
+  ],
+  "profile": "extended",
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "selected": {
+    "ATGCR": [
+      64,
+      0.002
+    ]
+  },
+  "ablation_mode": "full",
+  "planned_fits": 202,
+  "panel_limit": 256,
+  "campus_evaluated": {
+    "UNESA-UM-UNY": true,
+    "UNESA": true,
+    "UM": true,
+    "UNY": true,
+    "ITB": true,
+    "UI": true,
+    "ITB-UI": true
+  },
+  "forecast_cutoff": 2025,
+  "evaluation": "Annual tests from 2021 to 2025. The 2026 forecast uses records through 2025."
+}

@@ -1,0 +1,17 @@
+torch
+torch-geometric
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+plotly
+networkx
+sentence-transformers
+requests
+gdown
+pyarrow
+tqdm
+ipython
+psutil

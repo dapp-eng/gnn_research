@@ -1,0 +1,86 @@
+method,fold,task,epochs,epoch_limit,optimizer_updates,supervised_pairs,seed
+RGCN,fold_2021,first_time,13,100,104,22690,42
+HGT,fold_2021,first_time,16,100,128,27924,42
+DySAT,fold_2021,first_time,23,100,184,40121,42
+HTGNN,fold_2021,first_time,9,100,72,15701,42
+DHGNN,fold_2021,first_time,13,100,104,22690,42
+HyperGCN,fold_2021,first_time,22,100,176,38373,42
+DyGFormer,fold_2021,first_time,24,100,192,41859,42
+RGCN,fold_2021,recurrence,10,100,80,11174,42
+HGT,fold_2021,recurrence,42,100,336,47057,42
+DySAT,fold_2021,recurrence,11,100,88,12285,42
+HTGNN,fold_2021,recurrence,10,100,80,11174,42
+DHGNN,fold_2021,recurrence,11,100,88,12285,42
+HyperGCN,fold_2021,recurrence,37,100,296,41489,42
+DyGFormer,fold_2021,recurrence,19,100,152,21304,42
+RGCN,fold_2022,first_time,12,100,108,24019,42
+HGT,fold_2022,first_time,13,100,117,26018,42
+DySAT,fold_2022,first_time,31,100,279,61961,42
+HTGNN,fold_2022,first_time,9,100,81,18005,42
+DHGNN,fold_2022,first_time,13,100,117,26018,42
+HyperGCN,fold_2022,first_time,21,100,189,42004,42
+DyGFormer,fold_2022,first_time,13,100,117,26018,42
+RGCN,fold_2022,recurrence,11,100,99,14989,42
+HGT,fold_2022,recurrence,13,100,117,17710,42
+DySAT,fold_2022,recurrence,25,100,225,34115,42
+HTGNN,fold_2022,recurrence,14,100,126,19089,42
+DHGNN,fold_2022,recurrence,13,100,117,17710,42
+HyperGCN,fold_2022,recurrence,16,100,144,21816,42
+DyGFormer,fold_2022,recurrence,14,100,126,19089,42
+RGCN,fold_2023,first_time,11,100,110,24822,42
+HGT,fold_2023,first_time,17,100,170,38368,42
+DySAT,fold_2023,first_time,30,100,300,67651,42
+HTGNN,fold_2023,first_time,19,100,190,42865,42
+DHGNN,fold_2023,first_time,13,100,130,29346,42
+HyperGCN,fold_2023,first_time,19,100,190,42865,42
+DyGFormer,fold_2023,first_time,12,100,120,27091,42
+RGCN,fold_2023,recurrence,10,100,100,16093,42
+HGT,fold_2023,recurrence,20,100,200,32252,42
+DySAT,fold_2023,recurrence,10,100,100,16093,42
+HTGNN,fold_2023,recurrence,10,100,100,16093,42
+DHGNN,fold_2023,recurrence,12,100,120,19327,42
+HyperGCN,fold_2023,recurrence,11,100,110,17704,42
+DyGFormer,fold_2023,recurrence,10,100,100,16093,42
+RGCN,fold_2024,first_time,10,100,110,25115,42
+HGT,fold_2024,first_time,11,100,121,27637,42
+DySAT,fold_2024,first_time,37,100,407,92856,42
+HTGNN,fold_2024,first_time,17,100,187,42719,42
+DHGNN,fold_2024,first_time,12,100,132,30162,42
+HyperGCN,fold_2024,first_time,20,100,220,50245,42
+DyGFormer,fold_2024,first_time,12,100,132,30162,42
+RGCN,fold_2024,recurrence,26,100,286,48337,42
+HGT,fold_2024,recurrence,31,100,341,57664,42
+DySAT,fold_2024,recurrence,33,100,363,61388,42
+HTGNN,fold_2024,recurrence,24,100,264,44600,42
+DHGNN,fold_2024,recurrence,10,100,110,18576,42
+HyperGCN,fold_2024,recurrence,18,100,198,33506,42
+DyGFormer,fold_2024,recurrence,11,100,121,20430,42
+RGCN,fold_2025,first_time,10,100,120,27675,42
+HGT,fold_2025,first_time,11,100,132,30453,42
+DySAT,fold_2025,first_time,60,100,720,165924,42
+HTGNN,fold_2025,first_time,9,100,108,24916,42
+DHGNN,fold_2025,first_time,12,100,144,33234,42
+HyperGCN,fold_2025,first_time,17,100,204,47071,42
+DyGFormer,fold_2025,first_time,12,100,144,33234,42
+RGCN,fold_2025,recurrence,27,100,324,56963,42
+HGT,fold_2025,recurrence,12,100,144,25304,42
+DySAT,fold_2025,recurrence,27,100,324,56963,42
+HTGNN,fold_2025,recurrence,23,100,276,48488,42
+DHGNN,fold_2025,recurrence,10,100,120,21075,42
+HyperGCN,fold_2025,recurrence,19,100,228,40089,42
+DyGFormer,fold_2025,recurrence,10,100,120,21075,42
+ATGCR,fold_2021,first_time+recurrence,32,100,512,91645,42
+ATGCR,fold_2022,first_time+recurrence,48,100,864,161357,42
+ATGCR,fold_2023,first_time+recurrence,27,100,540,104412,42
+ATGCR,fold_2024,first_time+recurrence,30,100,660,131132,42
+ATGCR,fold_2025,first_time+recurrence,44,100,1056,214467,42
+ATGCR specialist,fold_2021,first_time,46,100,368,80112,42
+ATGCR specialist,fold_2021,recurrence,21,100,168,23535,42
+ATGCR specialist,fold_2022,first_time,36,100,324,71925,42
+ATGCR specialist,fold_2022,recurrence,57,100,513,77765,42
+ATGCR specialist,fold_2023,first_time,44,100,440,99155,42
+ATGCR specialist,fold_2023,recurrence,56,100,560,90186,42
+ATGCR specialist,fold_2024,first_time,36,100,396,90356,42
+ATGCR specialist,fold_2024,recurrence,15,100,165,27844,42
+ATGCR specialist,fold_2025,first_time,47,100,564,129986,42
+ATGCR specialist,fold_2025,recurrence,20,100,240,42195,42

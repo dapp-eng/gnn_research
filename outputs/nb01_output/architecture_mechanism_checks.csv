@@ -1,0 +1,8 @@
+model,mechanism,status,detail
+DyGFormer,Chronological first-hop histories exclude future papers,PASS,
+RGCN,"Per-relation normalization, basis weights, and root transformation",PASS,
+HGT,Local relabeling invariance across eleven typed relations,PASS,
+DySAT,Prefix invariance under future snapshot perturbations,PASS,
+HTGNN,Temporal identity alignment and sensitivity to relation type,PASS,
+DHGNN,Empty meta-path masking and causal temporal attention,PASS,
+HyperGCN,"Mediator weights, multiplicity, and isolated-node normalization",PASS,
