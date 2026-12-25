@@ -1,5 +1,5 @@
 # ATGCR · Forecasting Research Collaborations
-[Explore the Interactive Dashboard ↗](https://atgcr.streamlit.app/)
+[Explore the Interactive Dashboard ↗](https://atgcr-gnn.streamlit.app/)
 
 **Adaptive Temporal Graph-based Collaboration Ranking (ATGCR)** is a graph neural network framework for forecasting research collaborations through evolving academic networks, semantic similarity, and collaboration history.
 
