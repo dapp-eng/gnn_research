@@ -181,7 +181,7 @@ ATGCR achieved higher AP than all seven neural baselines on both tasks while rec
 | --- | ---: | ---: | ---: |
 | **ATGCR** | **21.80 s** | **0.4378** | **0.3331** |
 | DyGFormer | 62.28 s | 0.3139 | 0.2976 |
-| HyperGCN | 261.20 s | 0.2297 | 0.2459 |
+| HyperGCN | 261.20 s | 0.2304 | 0.2719 |
 | RGCN | 364.42 s | 0.2830 | 0.3069 |
 | DySAT | 518.99 s | 0.3394 | 0.2798 |
 | HGT | 707.57 s | 0.3584 | 0.2624 |
